@@ -24,6 +24,19 @@
 .education{display:grid;grid-template-columns:1fr 1fr;gap:13px}.edu{padding:20px;border:1px solid var(--line);border-radius:12px;background:white}.edu strong{font:700 13px var(--display)}.edu span{display:block;color:var(--muted);font-size:11px;margin-top:4px}
 .contact{background:#eee4dc;text-align:center;padding:75px 0}.contact h2{font:800 clamp(28px,4vw,40px)/1.2 var(--display);letter-spacing:-.04em;max-width:650px;margin:12px auto}.contact p{color:#66717b;font-size:13px;max-width:550px;margin:14px auto 24px}.contact .button-primary{background:var(--navy);color:white}.contact .button-outline{border-color:var(--navy);color:var(--navy)}footer{background:var(--navy);color:#c8d0d6;padding:22px 0;font-size:10px}.footer-inner{display:flex;justify-content:space-between;gap:15px}.footer-inner a{color:#e5b49e;text-decoration:none}
 @media(max-width:850px){.navlinks{gap:13px}.navlinks a{font-size:11px}}@media(max-width:700px){.wrap{width:calc(100% - 36px)}.nav{min-height:66px}.menu-button{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;padding:17px 22px 22px;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:13px}.navlinks.open{display:flex}.navlinks a{font-size:13px;padding:3px 0}.nav-cta{text-align:center}.hero{padding:72px 0 62px}.section{padding:62px 0}.section-head{display:block}.intro{margin-top:13px}.about-grid,.job{grid-template-columns:1fr;gap:22px}.lead-grid{grid-template-columns:1fr;gap:20px}.job{padding:21px}.grid4,.skills,.cert-grid,.education{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:15px 12px}.stat b{font-size:22px}.stat span{font-size:9px}.footer-inner{flex-direction:column;text-align:center}}@media(max-width:400px){.stats{grid-template-columns:1fr}.actions .button{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Softer warm-neutral treatment for formerly dark sections */
+.hero,.dark-band,footer{background:#e9e0d7;color:var(--ink)}
+.hero:after{border-color:rgba(179,108,80,.18);box-shadow:0 0 0 55px rgba(179,108,80,.035),0 0 0 110px rgba(179,108,80,.025)}
+.hero .eyebrow,.dark-band .kicker{color:var(--accent)}
+.hero-role{color:#66574f}
+.hero-copy,.hero-facts,.dark-band .intro,.lead p,footer{color:#5f625f}
+.hero-facts span:before{background:var(--accent)}
+.button-outline{border-color:#b89f90;color:var(--ink)}
+.lead{border-top-color:rgba(32,42,53,.16)}
+.contact .button-primary{background:#8f6c5a;color:#fff}
+.footer-inner a{color:var(--accent)}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kalpnath Singh Kushwaha","jobTitle":"Associate Director / Principal Architect","email":"mailto:kalpnathsingh.kushwaha@gmail.com","knowsAbout":["Enterprise Architecture","Solution Architecture","Technology Strategy","Python","FastAPI","Cloud-native Engineering","Generative AI","Engineering Leadership"]}</script>
 </head>
