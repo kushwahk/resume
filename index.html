@@ -1,1 +1,528 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kalpnath Singh Kushwaha | Enterprise Architect</title>
+
+<meta name="description"
+content="Professional portfolio of Kalpnath Singh Kushwaha - Principal Architect, Enterprise Architecture, AI and Digital Transformation.">
+
+<style>
+:root {
+    --navy: #10243a;
+    --blue: #2563eb;
+    --light: #f4f7fb;
+    --text: #253247;
+    --muted: #64748b;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+.hero {
+    background: linear-gradient(120deg, #10243a, #1e4974);
+    color: white;
+    padding: 95px 8%;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    color: #93c5fd;
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 780px;
+    color: #e2e8f0;
+    font-size: 17px;
+}
+
+.buttons {
+    margin-top: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 5px 10px 5px 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background: #3b82f6;
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+section h2 {
+    color: var(--navy);
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+section h3 {
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+.about-text {
+    max-width: 900px;
+    font-size: 16px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.stat {
+    background: white;
+    padding: 22px;
+    border-radius: 9px;
+    box-shadow: 0 3px 15px #00000008;
+}
+
+.stat strong {
+    display: block;
+    font-size: 25px;
+    color: var(--blue);
+}
+
+.stat span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 9px;
+    box-shadow: 0 3px 15px #00000008;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    background: #e0ebff;
+    color: #17458a;
+    padding: 7px 13px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.experience {
+    border-left: 3px solid var(--blue);
+    padding: 5px 0 25px 22px;
+    margin-left: 8px;
+}
+
+.experience ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.experience li {
+    margin-bottom: 7px;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.contact {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact a {
+    color: #93c5fd;
+    text-decoration: none;
+    margin: 10px;
+}
+
+footer {
+    background: #091827;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .grid, .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+}
+
+@media print {
+    header, .buttons, footer {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .hero {
+        padding: 30px;
+        background: white;
+        color: black;
+    }
+
+    .hero p, .hero h2 {
+        color: black;
+    }
+
+    .container {
+        padding: 25px;
+    }
+
+    .card, .stat {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">KSK | Portfolio</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Kalpnath Singh Kushwaha</h1>
+    <h2>Principal Architect | Enterprise Architecture | Technology Leadership</h2>
+
+    <p>
+        Technology leader with 20 years of experience in enterprise
+        architecture, solution design, cloud-native engineering,
+        digital transformation and large-scale technology delivery.
+        Passionate about building scalable platforms, modernizing
+        enterprise ecosystems and driving AI-first engineering.
+    </p>
+
+    <div class="buttons">
+        <a href="#contact" class="btn btn-primary">Contact Me</a>
+        <a href="resume.pdf" class="btn btn-outline" download>
+            Download Resume
+        </a>
+    </div>
+</section>
+
+<section class="container" id="about">
+    <h2>About Me</h2>
+
+    <p class="about-text">
+        I am a technology and architecture leader currently working
+        as an Associate Director / Principal Architect at Cognizant.
+        My experience spans enterprise solution architecture,
+        technical strategy, architecture governance, engineering
+        excellence and multi-project delivery leadership.
+
+        I combine hands-on technical expertise with strategic
+        leadership to translate business requirements into
+        scalable, secure and resilient technology solutions.
+    </p>
+
+    <div class="stats">
+        <div class="stat">
+            <strong>20 Years</strong>
+            <span>Technology Experience</span>
+        </div>
+
+        <div class="stat">
+            <strong>25+</strong>
+            <span>Team Members Led</span>
+        </div>
+
+        <div class="stat">
+            <strong>Architecture</strong>
+            <span>Enterprise & Solution Design</span>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="expertise">
+    <h2>Core Expertise</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Enterprise Architecture</h3>
+            <p>
+                Enterprise architecture, solution architecture,
+                architecture governance, technology evaluation,
+                modernization and technical strategy.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>AI & Digital Transformation</h3>
+            <p>
+                Generative AI, RAG pipelines, AI adoption,
+                intelligent automation, AI-first engineering
+                and enterprise AI integration.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Cloud & Distributed Systems</h3>
+            <p>
+                AWS, GCP, microservices, cloud-native platforms,
+                Kubernetes, Docker, high availability,
+                scalability and resilience.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Engineering Leadership</h3>
+            <p>
+                Technical governance, delivery excellence,
+                engineering productivity, team development,
+                workforce planning and client engagement.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="container">
+    <h2>Technical Skills</h2>
+
+    <h3>Languages & Frameworks</h3>
+    <div class="skills">
+        <span class="skill">Python</span>
+        <span class="skill">Java</span>
+        <span class="skill">FastAPI</span>
+        <span class="skill">Django</span>
+        <span class="skill">Angular</span>
+        <span class="skill">React</span>
+    </div>
+
+    <br>
+
+    <h3>Architecture & Platforms</h3>
+    <div class="skills">
+        <span class="skill">Microservices</span>
+        <span class="skill">REST APIs</span>
+        <span class="skill">Event-Driven Architecture</span>
+        <span class="skill">Distributed Systems</span>
+        <span class="skill">Kubernetes</span>
+        <span class="skill">Docker</span>
+    </div>
+
+    <br>
+
+    <h3>Cloud & DevOps</h3>
+    <div class="skills">
+        <span class="skill">AWS</span>
+        <span class="skill">GCP</span>
+        <span class="skill">CI/CD</span>
+        <span class="skill">GitHub</span>
+        <span class="skill">DevOps</span>
+    </div>
+
+    <br>
+
+    <h3>AI & Data</h3>
+    <div class="skills">
+        <span class="skill">Generative AI</span>
+        <span class="skill">RAG</span>
+        <span class="skill">LLMs</span>
+        <span class="skill">Oracle</span>
+        <span class="skill">PostgreSQL</span>
+        <span class="skill">MySQL</span>
+    </div>
+</section>
+
+<section class="container" id="experience">
+    <h2>Professional Experience</h2>
+
+    <div class="experience">
+        <h3>Associate Director / Principal Architect</h3>
+        <p class="muted">Cognizant | Current Position</p>
+
+        <ul>
+            <li>
+                Leading architecture and technical delivery
+                across multiple client projects.
+            </li>
+            <li>
+                Managing and mentoring engineering teams
+                across multiple engagements.
+            </li>
+            <li>
+                Driving solution design, technology evaluation
+                and architecture governance.
+            </li>
+            <li>
+                Promoting AI-assisted engineering and
+                developer productivity using GenAI tools.
+            </li>
+            <li>
+                Supporting technical strategy, risk management
+                and engineering excellence.
+            </li>
+        </ul>
+    </div>
+
+    <!-- Add previous companies and roles here -->
+
+</section>
+
+<section class="container">
+    <h2>Certifications & Learning</h2>
+
+    <div class="card">
+        <p>
+            <strong>TOGAF Enterprise Architecture</strong><br>
+            <span class="muted">
+                Add exact certification / examination status here.
+            </span>
+        </p>
+        <br>
+        <p>
+            <strong>Cloud Architecture & AI</strong><br>
+            <span class="muted">
+                Add completed certifications and relevant credentials.
+            </span>
+        </p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Let's Connect</h2>
+
+    <p>
+        Open to discussions around enterprise architecture,
+        technology leadership and digital transformation.
+    </p>
+
+    <br>
+
+    <a href="mailto:YOUR_EMAIL@example.com">Email Me</a>
+
+    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"
+       target="_blank" rel="noopener noreferrer">
+       LinkedIn Profile
+    </a>
+
+    <br><br>
+
+    <a href="resume.pdf" download>Download My Resume</a>
+</section>
+
+<footer>
+    © 2026 Kalpnath Singh Kushwaha | Professional Portfolio
+</footer>
+
+</body>
+</html>
